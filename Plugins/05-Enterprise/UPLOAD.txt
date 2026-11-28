@@ -1,0 +1,41 @@
+Enterprise — upload sheet (#05 in the upload order)
+========================================================================
+Jar to upload:   Enterprise-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore, MarketForge
+Works with:      Nexus
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            Enterprise
+Slug:            enterprise  (or universesuite-enterprise if taken)
+Summary:
+    Players found businesses, hire employees, pay wages automatically, run chest shops and take
+    their company public: IPOs, share trading on an order book, dividends and shareholder
+    payouts. Needs MarketForge.
+Icon:            icon-512.png
+Categories:      economy, social
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/Enterprise/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); MarketForge (required); Nexus (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           Enterprise
+Tag line:        Player businesses with payroll, chest shops and a stock exchange
+Category:        Economy
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/Enterprise/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

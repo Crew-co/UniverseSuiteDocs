@@ -1,0 +1,41 @@
+Rift — upload sheet (#10 in the upload order)
+========================================================================
+Jar to upload:   Rift-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore, WorldForge, MythicEncounters
+Works with:      MarketForge, Ascension, Multiverse
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            Rift
+Slug:            rift  (or universesuite-rift if taken)
+Summary:
+    Parties and instanced dungeon runs with difficulties, lives, time limits, cooldowns,
+    leaderboards, crash recovery and reconnect grace — single-template or procedurally
+    generated. Needs WorldForge and MythicEncounters.
+Icon:            icon-512.png
+Categories:      adventure, minigame
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/Rift/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); WorldForge (required); MythicEncounters (required); MarketForge (optional); Ascension (optional); Multiverse (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           Rift
+Tag line:        Instanced party dungeons with procedural layouts
+Category:        Game Mode
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/Rift/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

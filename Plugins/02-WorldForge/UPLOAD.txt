@@ -1,0 +1,41 @@
+WorldForge — upload sheet (#02 in the upload order)
+========================================================================
+Jar to upload:   WorldForge-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      -
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            WorldForge
+Slug:            worldforge  (or universesuite-worldforge if taken)
+Summary:
+    Per-world rules (PvP, flags, game rules, time/weather locks, borders, entry permissions),
+    structure templates you save in-game, and a Folia-safe instance grid used by dungeons and
+    arenas.
+Icon:            icon-512.png
+Categories:      management, world-generation
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/WorldForge/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           WorldForge
+Tag line:        World profiles, flags, templates and a Folia-safe instance grid
+Category:        World Management
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/WorldForge/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

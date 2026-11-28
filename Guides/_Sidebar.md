@@ -1,0 +1,30 @@
+**[Home](Home.md)**
+
+**Guides**
+- [Getting Started](Getting-Started.md)
+- [Economy Guide](Economy-Guide.md)
+- [Running a Network](Networks.md)
+- [Placeholders](Placeholders.md)
+- [Permissions](Permissions.md)
+- [For Developers](Developers.md)
+- [Troubleshooting](Troubleshooting.md)
+
+**Plugins**
+- [UniverseCore](UniverseCore.md)
+- [WorldForge](WorldForge.md)
+- [MarketForge](MarketForge.md)
+- [Ascension](Ascension.md)
+- [Enterprise](Enterprise.md)
+- [Relics](Relics.md)
+- [QuestWeaver](QuestWeaver.md)
+- [GuildCore](GuildCore.md)
+- [MythicEncounters](MythicEncounters.md)
+- [Rift](Rift.md)
+- [LivingWorld](LivingWorld.md)
+- [Kingdoms](Kingdoms.md)
+- [WorldPulse](WorldPulse.md)
+- [Multiverse](Multiverse.md)
+- [Sentinel](Sentinel.md)
+- [Automata](Automata.md)
+- [Nexus](Nexus.md)
+- [NexusVelocity](NexusVelocity.md)

@@ -1,0 +1,54 @@
+[CENTER][IMG]https://raw.githubusercontent.com/Crew-co/UniverseSuiteDocs/main/docs/branding/banners/worldforge.png[/IMG][/CENTER]
+
+Per-world rules (PvP, flags, game rules, time/weather locks, borders, entry permissions), structure templates you save in-game, and a Folia-safe instance grid used by dungeons and arenas.
+
+[QUOTE][B]Part of [URL='https://crew-co.github.io/UniverseSuiteDocs']UniverseSuite[/URL].[/B] Needs [URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']UniverseCore[/URL] (free). Install only the plugins you want — they connect automatically.[/QUOTE]
+
+[SIZE=5][B]Features[/B][/SIZE]
+
+[LIST]
+[*][B]World profiles[/B] — Per world: PvP, difficulty, game rules, locked time or weather, world border, entry permission with a custom deny message.
+[*][B]Flags[/B] — Block break/place, mob spawning, explosions, PvP damage (arrows and TNT included), fire spread, item drops, hunger, fall damage, crop trampling, elytra and ender pearls. [FONT=Courier New]worldforge.bypass[/FONT] ignores them.
+[*][B]Templates[/B] — Select two corners with [FONT=Courier New]/wf pos1[/FONT] and [FONT=Courier New]/wf pos2[/FONT], save with [FONT=Courier New]/wf save <id>[/FONT]. Templates are standard Structure Block files.
+[*][B]Instance grid[/B] — Dungeon runs and arenas are pasted into far-apart cells so each runs in its own Folia region. Cells are cleared after use, recovered after a crash, and released automatically if an addon forgets one.
+[*][B]Built-in examples[/B] — Generates a ready-to-use crypt dungeon and six catacomb rooms on first start, used by Rift's example dungeons.
+[/LIST]
+
+[SIZE=5][B]Requirements[/B][/SIZE]
+
+[LIST]
+[*]Paper 1.16.5 through 26.x (Paper), 1.19.4+ (Folia)
+[*]Java 8+ (whatever your server version needs)
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']UniverseCore[/URL]
+[/LIST]
+
+[SIZE=5][B]Quick start[/B][/SIZE]
+
+[LIST=1]
+[*]Install UniverseCore and WorldForge, start once.
+[*]Edit [FONT=Courier New]profiles:[/FONT] in [FONT=Courier New]plugins/WorldForge/config.yml[/FONT] to set rules per world (keys are world keys like [FONT=Courier New]minecraft:overworld[/FONT]).
+[*][FONT=Courier New]/wf reload[/FONT] applies the changes.
+[/LIST]
+
+[SIZE=5][B]Commands[/B][/SIZE]
+
+[SPOILER=Commands]
+[LIST]
+[*][FONT=Courier New]/worldforge[/FONT] (/wf) — World management — [FONT=Courier New]worldforge.admin[/FONT]
+[/LIST]
+[/SPOILER]
+
+Every subcommand, permission and config option is in the [B][URL='https://crew-co.github.io/UniverseSuiteDocs/WorldForge/']full guide[/URL][/B].
+
+[SIZE=5][B]FAQ[/B][/SIZE]
+
+[B]Can it create worlds?[/B]  
+On Paper, yes ([FONT=Courier New]/wf create[/FONT] and [FONT=Courier New]worlds:[/FONT] in config). Folia can't create worlds from plugins, so instances use cells of an existing world there.
+
+[SIZE=5][B]Links[/B][/SIZE]
+
+[LIST]
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/WorldForge/']Guide[/URL] · [URL='https://crew-co.github.io/UniverseSuiteDocs']All UniverseSuite plugins[/URL] · [URL='https://github.com/Crew-co/UniverseSuiteDocs/issues']Report a bug[/URL]
+[/LIST]
+
+Free to use on any server. All rights reserved — see the [URL='https://github.com/Crew-co/UniverseSuiteDocs/blob/main/LICENSE']licence[/URL].

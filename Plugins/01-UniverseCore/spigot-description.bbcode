@@ -1,0 +1,61 @@
+[CENTER][IMG]https://raw.githubusercontent.com/Crew-co/UniverseSuiteDocs/main/docs/branding/banners/universecore.png[/IMG][/CENTER]
+
+Required by every UniverseSuite module: shared database pool and migrations, service registry, audit trail, scoreboard sidebar, placeholders, GUI/command toolkit and a health dashboard. Paper and Folia.
+
+[SIZE=5][B]Features[/B][/SIZE]
+
+[LIST]
+[*][B]One database for everything[/B] — SQLite out of the box; MySQL, MariaDB or PostgreSQL for networks. Every module gets versioned migrations and a shared, async connection pool, so nothing blocks the game threads.
+[*][B]Module manager[/B] — Install only the modules you want. [FONT=Courier New]/universe modules[/FONT] shows what's enabled and why anything failed. Modules check they're compatible with your core version and tell you to update if not.
+[*][B]Audit trail[/B] — Money moves, trades, level-ups and admin actions are recorded in batches. Staff search it with [FONT=Courier New]/universe audit[/FONT]; Sentinel watches it for abuse.
+[*][B]Sidebar & placeholders[/B] — A per-player scoreboard built from config lines with suite placeholders like [FONT=Courier New]{balance}[/FONT], [FONT=Courier New]{kingdom}[/FONT], [FONT=Courier New]{season}[/FONT] and [FONT=Courier New]{skill:mining}[/FONT]. Per-world layouts, hide-when-empty lines, [FONT=Courier New]/sidebar[/FONT] toggle.
+[*][B]Health dashboard[/B] — [FONT=Courier New]/universe[/FONT] opens a GUI with database ping, pool and queue sizes, audit backlog, TPS and module states.
+[*][B]Built for Folia[/B] — Every scheduler call is region-aware, players move with async teleports, and custom events pick the right thread flag automatically.
+[/LIST]
+
+[SIZE=5][B]Requirements[/B][/SIZE]
+
+[LIST]
+[*]Paper 1.16.5 through 26.x (Paper), 1.19.4+ (Folia)
+[*]Java 8+ (whatever your server version needs)
+[/LIST]
+
+[SIZE=5][B]Quick start[/B][/SIZE]
+
+[LIST=1]
+[*]Drop [FONT=Courier New]UniverseCore.jar[/FONT] into [FONT=Courier New]plugins/[/FONT] and start the server once.
+[*]Optional: switch [FONT=Courier New]database.type[/FONT] in [FONT=Courier New]plugins/UniverseCore/config.yml[/FONT] to [FONT=Courier New]mysql[/FONT]/[FONT=Courier New]mariadb[/FONT]/[FONT=Courier New]postgres[/FONT] for a network.
+[*]Add any UniverseSuite modules you want and restart.
+[*]Run [FONT=Courier New]/universe[/FONT] to check everything is green.
+[/LIST]
+
+[SIZE=5][B]Commands[/B][/SIZE]
+
+[SPOILER=Commands]
+[LIST]
+[*][FONT=Courier New]/sidebar[/FONT] (/sb) — Toggle the UniverseSuite sidebar
+[*][FONT=Courier New]/universe[/FONT] (/uni) — UniverseSuite administration — [FONT=Courier New]universe.admin[/FONT]
+[/LIST]
+[/SPOILER]
+
+Every subcommand, permission and config option is in the [B][URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']full guide[/URL][/B].
+
+[SIZE=5][B]Placeholders[/B][/SIZE]
+
+[FONT=Courier New]{class}[/FONT], [FONT=Courier New]{date}[/FONT], [FONT=Courier New]{events}[/FONT], [FONT=Courier New]{max_players}[/FONT], [FONT=Courier New]{online}[/FONT], [FONT=Courier New]{ping}[/FONT], [FONT=Courier New]{player}[/FONT], [FONT=Courier New]{prestige}[/FONT], [FONT=Courier New]{reality}[/FONT], [FONT=Courier New]{season}[/FONT], [FONT=Courier New]{season_progress}[/FONT], [FONT=Courier New]{skill}[/FONT], [FONT=Courier New]{time}[/FONT], [FONT=Courier New]{total_level}[/FONT], [FONT=Courier New]{tps}[/FONT], [FONT=Courier New]{world}[/FONT]
+
+[SIZE=5][B]FAQ[/B][/SIZE]
+
+[B]Do I need all the modules?[/B]  
+No. UniverseCore is the only requirement; each module lists the others it needs (for example Enterprise needs MarketForge).
+
+[B]Does it work on Folia?[/B]  
+Yes, everything is Folia-safe. The sidebar is Paper-only because Folia has no scoreboard API.
+
+[SIZE=5][B]Links[/B][/SIZE]
+
+[LIST]
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']Guide[/URL] · [URL='https://crew-co.github.io/UniverseSuiteDocs']All UniverseSuite plugins[/URL] · [URL='https://github.com/Crew-co/UniverseSuiteDocs/issues']Report a bug[/URL]
+[/LIST]
+
+Free to use on any server. All rights reserved — see the [URL='https://github.com/Crew-co/UniverseSuiteDocs/blob/main/LICENSE']licence[/URL].

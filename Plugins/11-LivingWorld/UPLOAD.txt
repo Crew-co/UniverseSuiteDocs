@@ -1,0 +1,40 @@
+LivingWorld — upload sheet (#11 in the upload order)
+========================================================================
+Jar to upload:   LivingWorld-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      MarketForge, Ascension
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            LivingWorld
+Slug:            livingworld  (or universesuite-livingworld if taken)
+Summary:
+    NPCs that follow daily routines, branching dialogue, NPC and faction reputation, memory of
+    past conversations, and NPC shops with daily limits. Paper & Folia.
+Icon:            icon-512.png
+Categories:      adventure, social
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/LivingWorld/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); MarketForge (optional); Ascension (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           LivingWorld
+Tag line:        NPCs with routines, branching dialogue, reputation and shops
+Category:        Fun
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/LivingWorld/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

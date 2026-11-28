@@ -1,0 +1,41 @@
+Sentinel — upload sheet (#15 in the upload order)
+========================================================================
+Jar to upload:   Sentinel-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      MarketForge, Enterprise, Ascension, Rift
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            Sentinel
+Slug:            sentinel  (or universesuite-sentinel if taken)
+Summary:
+    Detects economy abuse, alt funnels, x-ray, duplicated unique items and rapid gains — every
+    alert shows the numbers behind it. Container log, persistent economy freezes, staff notes
+    and webhooks. Paper & Folia.
+Icon:            icon-512.png
+Categories:      management, utility
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/Sentinel/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); MarketForge (optional); Enterprise (optional); Ascension (optional); Rift (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           Sentinel
+Tag line:        Explainable anti-abuse detections with evidence and staff tools
+Category:        Admin Tools
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/Sentinel/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

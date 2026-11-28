@@ -1,0 +1,40 @@
+NexusVelocity — upload sheet (#18 in the upload order)
+========================================================================
+Jar to upload:   NexusVelocity-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     nothing
+Works with:      -
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            NexusVelocity
+Slug:            nexusvelocity  (or universesuite-nexusvelocity if taken)
+Summary:
+    The Velocity proxy side of Nexus: moves players between servers on request, network-wide
+    /glist and /find, signed with the same secret as your backends.
+Icon:            icon-512.png
+Categories:      utility
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/NexusVelocity/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Velocity
+    Game versions:  the Minecraft versions your proxy serves (Velocity 3.x)
+    Dependencies:   none   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           NexusVelocity
+Tag line:        Velocity companion for Nexus: sends, network list and find
+Category:        Tools and Utilities
+Icon:            icon-128.png
+Native version:  (Velocity plugin - post under BungeeCord/Proxy)
+Tested versions: -
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/NexusVelocity/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

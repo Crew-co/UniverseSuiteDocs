@@ -1,0 +1,41 @@
+UniverseCore — upload sheet (#01 in the upload order)
+========================================================================
+Jar to upload:   UniverseCore-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     nothing
+Works with:      -
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            UniverseCore
+Slug:            universecore  (or universesuite-universecore if taken)
+Summary:
+    Required by every UniverseSuite module: shared database pool and migrations, service
+    registry, audit trail, scoreboard sidebar, placeholders, GUI/command toolkit and a health
+    dashboard. Paper and Folia.
+Icon:            icon-512.png
+Categories:      library, management
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   none   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           UniverseCore
+Tag line:        The shared foundation every UniverseSuite plugin runs on
+Category:        Libraries / APIs
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

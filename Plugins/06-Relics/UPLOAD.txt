@@ -1,0 +1,41 @@
+Relics — upload sheet (#06 in the upload order)
+========================================================================
+Jar to upload:   Relics-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      MarketForge
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            Relics
+Slug:            relics  (or universesuite-relics if taken)
+Summary:
+    Equipment with rarities, random affixes, on-hit abilities, kill-based evolution, upgrades,
+    set bonuses, mob drops, crafting recipes, salvage and rare-find announcements. Paper &
+    Folia.
+Icon:            icon-512.png
+Categories:      equipment, adventure
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/Relics/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); MarketForge (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           Relics
+Tag line:        Rarity gear with affixes, on-hit abilities, evolution and sets
+Category:        Mechanics
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/Relics/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

@@ -1,0 +1,41 @@
+MarketForge — upload sheet (#03 in the upload order)
+========================================================================
+Jar to upload:   MarketForge-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      Vault, Nexus
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            MarketForge
+Slug:            marketforge  (or universesuite-marketforge if taken)
+Summary:
+    An exact-money economy with a player-run commodity exchange (order books, escrow, price
+    charts), an auction house for unique items, collection box, bank notes and money-supply
+    stats. Vault bridge included. Paper & Folia.
+Icon:            icon-512.png
+Categories:      economy
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/MarketForge/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); Vault (optional); Nexus (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           MarketForge
+Tag line:        Player-run economy: exchange, auction house and an exact ledger
+Category:        Economy
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/MarketForge/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

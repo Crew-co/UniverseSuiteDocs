@@ -1,0 +1,41 @@
+WorldPulse — upload sheet (#13 in the upload order)
+========================================================================
+Jar to upload:   WorldPulse-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      -
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            WorldPulse
+Slug:            worldpulse  (or universesuite-worldpulse if taken)
+Summary:
+    Real-time seasons with temperature and climate (clothing, shelter, heat sources, comfort
+    bands), seasonal crops, harvests and mobs, world events with boss bars, ambient particles
+    and regional ore depletion. Paper & Folia.
+Icon:            icon-512.png
+Categories:      game-mechanics, world-generation
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/WorldPulse/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           WorldPulse
+Tag line:        Real-time seasons, temperature, world events and ore depletion
+Category:        Mechanics
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/WorldPulse/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

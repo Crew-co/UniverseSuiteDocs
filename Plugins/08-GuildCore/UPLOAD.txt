@@ -1,0 +1,41 @@
+GuildCore — upload sheet (#08 in the upload order)
+========================================================================
+Jar to upload:   GuildCore-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      MarketForge, QuestWeaver, Ascension
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            GuildCore
+Slug:            guildcore  (or universesuite-guildcore if taken)
+Summary:
+    Guilds that get hired across borders: a contracts and bounties board with escrowed rewards,
+    recruitment and applications, specialisations, rank permissions, a logged vault, missions
+    and alliances. Pairs with Kingdoms.
+Icon:            icon-512.png
+Categories:      social, game-mechanics
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/GuildCore/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); MarketForge (optional); QuestWeaver (optional); Ascension (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           GuildCore
+Tag line:        Guilds as companies: contracts, bounties, recruitment and specialisations
+Category:        Mechanics
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/GuildCore/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

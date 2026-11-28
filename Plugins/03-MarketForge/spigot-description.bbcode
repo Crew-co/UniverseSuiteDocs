@@ -1,0 +1,78 @@
+[CENTER][IMG]https://raw.githubusercontent.com/Crew-co/UniverseSuiteDocs/main/docs/branding/banners/marketforge.png[/IMG][/CENTER]
+
+An exact-money economy with a player-run commodity exchange (order books, escrow, price charts), an auction house for unique items, collection box, bank notes and money-supply stats. Vault bridge included. Paper & Folia.
+
+[QUOTE][B]Part of [URL='https://crew-co.github.io/UniverseSuiteDocs']UniverseSuite[/URL].[/B] Needs [URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']UniverseCore[/URL] (free). Install only the plugins you want — they connect automatically.[/QUOTE]
+
+[SIZE=5][B]Features[/B][/SIZE]
+
+[LIST]
+[*][B]Exact ledger[/B] — Balances are stored in exact cents, every transfer is one guarded transaction (balances can't go negative, even under load) and every movement is audited. [FONT=Courier New]/bal history[/FONT] shows it.
+[*][B]Player exchange ([FONT=Courier New]/ex[/FONT])[/B] — Every item has an order book. Players post buy and sell orders at their price; the exchange matches best price first. Items and money are held in escrow, so trades can't be backed out of. Market orders, price history, 24h change and sparkline charts.
+[*][B]Auction house ([FONT=Courier New]/ah[/FONT])[/B] — Fixed-price listings for anything the exchange can't take: enchanted gear, named items, shulkers. Sort, search, confirm screen, listings expire back to the seller.
+[*][B]Collection box[/B] — Bought items and returned listings wait safely until collected, and are delivered automatically when online.
+[*][B]Fees that drain money[/B] — Exchange and auction fees go to the server treasury, keeping inflation in check. [FONT=Courier New]/eco stats[/FONT] shows the money supply.
+[*][B]Bank notes[/B] — [FONT=Courier New]/banknote[/FONT] turns money into a dupe-proof paper note players can trade.
+[*][B]Vault bridge[/B] — Any plugin that uses Vault uses MarketForge money.
+[*][B]Optional server market[/B] — The classic supply/demand server shop is still included, off by default.
+[/LIST]
+
+[SIZE=5][B]Requirements[/B][/SIZE]
+
+[LIST]
+[*]Paper 1.16.5 through 26.x (Paper), 1.19.4+ (Folia)
+[*]Java 8+ (whatever your server version needs)
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']UniverseCore[/URL]
+[*]Optional: [URL='https://crew-co.github.io/UniverseSuiteDocs/Nexus/']Nexus[/URL]
+[/LIST]
+
+[SIZE=5][B]Quick start[/B][/SIZE]
+
+[LIST=1]
+[*]Install UniverseCore and MarketForge, start once.
+[*]Set your currency name, format and starting balance under [FONT=Courier New]currency:[/FONT] in [FONT=Courier New]plugins/MarketForge/config.yml[/FONT].
+[*]Players hold an item and run [FONT=Courier New]/ex[/FONT] → [I]Trade what I'm holding[/I], or [FONT=Courier New]/ah sell <price>[/FONT] for unique items.
+[*]On a network, set [FONT=Courier New]exchange.host-server[/FONT] to the one server that runs the order books.
+[/LIST]
+
+[SIZE=5][B]Commands[/B][/SIZE]
+
+[SPOILER=Commands]
+[LIST]
+[*][FONT=Courier New]/ah[/FONT] (/auction, /auctionhouse, /listings) — The auction house: buy and sell any item
+[*][FONT=Courier New]/balance[/FONT] (/bal, /money) — Show a balance
+[*][FONT=Courier New]/baltop[/FONT] (/moneytop, /richest) — Richest players
+[*][FONT=Courier New]/pay[/FONT] — Send money to a player
+[*][FONT=Courier New]/eco[/FONT] — Economy administration — [FONT=Courier New]marketforge.admin[/FONT]
+[*][FONT=Courier New]/market[/FONT] (/mf) — Market (the player exchange, plus the server market if enabled)
+[*][FONT=Courier New]/sell[/FONT] — Sell to the market — [FONT=Courier New]marketforge.trade[/FONT]
+[*][FONT=Courier New]/worth[/FONT] (/price) — What the item in your hand is worth
+[*][FONT=Courier New]/banknote[/FONT] (/note, /cheque) — Turn money into a tradeable bank note — [FONT=Courier New]marketforge.notes[/FONT]
+[*][FONT=Courier New]/exchange[/FONT] (/ex, /trade) — The player-run exchange: buy and sell with other players
+[/LIST]
+[/SPOILER]
+
+Every subcommand, permission and config option is in the [B][URL='https://crew-co.github.io/UniverseSuiteDocs/MarketForge/']full guide[/URL][/B].
+
+[SIZE=5][B]Placeholders[/B][/SIZE]
+
+[FONT=Courier New]{balance}[/FONT]
+
+[SIZE=5][B]FAQ[/B][/SIZE]
+
+[B]Where does money come from?[/B]  
+Starting balances, jobs/rewards from other modules (bosses, quests, payroll) and NPC shops. Fees on the exchange and auction house remove money.
+
+[B]Can players sell damaged or enchanted items on the exchange?[/B]  
+No — the exchange only takes plain items so every unit is identical. Use the auction house for those.
+
+[B]Is there a server shop?[/B]  
+Yes, set [FONT=Courier New]server-market.enabled: true[/FONT]. With it off, [FONT=Courier New]/market[/FONT], [FONT=Courier New]/sell hand[/FONT] and [FONT=Courier New]/worth[/FONT] use the player exchange.
+
+[SIZE=5][B]Links[/B][/SIZE]
+
+[LIST]
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/MarketForge/']Guide[/URL] · [URL='https://crew-co.github.io/UniverseSuiteDocs']All UniverseSuite plugins[/URL] · [URL='https://github.com/Crew-co/UniverseSuiteDocs/issues']Report a bug[/URL]
+[/LIST]
+
+Free to use on any server. All rights reserved — see the [URL='https://github.com/Crew-co/UniverseSuiteDocs/blob/main/LICENSE']licence[/URL].

@@ -1,0 +1,51 @@
+[CENTER][IMG]https://raw.githubusercontent.com/Crew-co/UniverseSuiteDocs/main/docs/branding/banners/nexus.png[/IMG][/CENTER]
+
+Connect UniverseSuite servers behind Velocity: signed Redis messaging, server presence, safe player-data handoff between servers, network /msg, staff and global chat, broadcasts and alert relay.
+
+[QUOTE][B]Part of [URL='https://crew-co.github.io/UniverseSuiteDocs']UniverseSuite[/URL].[/B] Needs [URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']UniverseCore[/URL] (free). Install only the plugins you want — they connect automatically.[/QUOTE]
+
+[SIZE=5][B]Features[/B][/SIZE]
+
+[LIST]
+[*][B]Safe handoff[/B] — When a player switches servers, their data is saved before the next server loads it — no rollbacks or dupes.
+[*][B]Signed messaging[/B] — Redis pub/sub with HMAC signatures, so nothing else on Redis can impersonate your servers.
+[*][B]Network chat[/B] — [FONT=Courier New]/msg[/FONT] and [FONT=Courier New]/r[/FONT] across servers, staff chat [FONT=Courier New]/sc[/FONT], optional global chat.
+[*][B]Presence[/B] — [FONT=Courier New]/nexus players[/FONT] and [FONT=Courier New]/find[/FONT] show who's online where.
+[/LIST]
+
+[SIZE=5][B]Requirements[/B][/SIZE]
+
+[LIST]
+[*]Paper 1.16.5 through 26.x (Paper), 1.19.4+ (Folia)
+[*]Java 8+ (whatever your server version needs)
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']UniverseCore[/URL]
+[/LIST]
+
+[SIZE=5][B]Quick start[/B][/SIZE]
+
+[LIST=1]
+[*]Point every server's UniverseCore at the same MySQL/MariaDB/Postgres database.
+[*]Run Redis, install Nexus on every backend with a unique [FONT=Courier New]server-id[/FONT], and NexusVelocity on the proxy.
+[*]Set the same [FONT=Courier New]secret[/FONT] everywhere.
+[/LIST]
+
+[SIZE=5][B]Commands[/B][/SIZE]
+
+[SPOILER=Commands]
+[LIST]
+[*][FONT=Courier New]/nexus[/FONT] (/network) — Network tools — [FONT=Courier New]nexus.admin[/FONT]
+[*][FONT=Courier New]/msg[/FONT] (/tell, /w, /whisper, /m, /pm) — Private message anyone on the network — [FONT=Courier New]nexus.msg[/FONT]
+[*][FONT=Courier New]/reply[/FONT] (/r) — Reply to your last private message — [FONT=Courier New]nexus.msg[/FONT]
+[*][FONT=Courier New]/staffchat[/FONT] (/sc) — Talk to staff on every server — [FONT=Courier New]nexus.staffchat[/FONT]
+[/LIST]
+[/SPOILER]
+
+Every subcommand, permission and config option is in the [B][URL='https://crew-co.github.io/UniverseSuiteDocs/Nexus/']full guide[/URL][/B].
+
+[SIZE=5][B]Links[/B][/SIZE]
+
+[LIST]
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/Nexus/']Guide[/URL] · [URL='https://crew-co.github.io/UniverseSuiteDocs']All UniverseSuite plugins[/URL] · [URL='https://github.com/Crew-co/UniverseSuiteDocs/issues']Report a bug[/URL]
+[/LIST]
+
+Free to use on any server. All rights reserved — see the [URL='https://github.com/Crew-co/UniverseSuiteDocs/blob/main/LICENSE']licence[/URL].

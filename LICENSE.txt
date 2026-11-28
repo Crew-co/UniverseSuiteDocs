@@ -1,0 +1,44 @@
+UniverseSuite — End User Licence
+Copyright (c) 2025-2026 CrewCo. All rights reserved.
+
+"The Software" means the UniverseSuite plugins (UniverseCore, every UniverseSuite module and
+NexusVelocity), their source code, compiled jars, configuration files, artwork and documentation.
+"The API" means the universe-api jar that CrewCo publishes for addon developers.
+
+1. Permission to use
+   You may download the Software free of charge from CrewCo's official pages (Modrinth, SpigotMC
+   and https://github.com/Crew-co/UniverseSuiteDocs) and run it on any number of Minecraft
+   servers you operate, including servers that make money (donations, ranks or store sales).
+   You may edit the configuration files and language files for your own servers.
+
+2. What you may not do
+   Unless CrewCo gives you written permission, you may not:
+   a) re-upload, sell, rent, sublicense or otherwise redistribute the Software, in whole or in
+      part, modified or not, including in server packs or "plugin bundles";
+   b) decompile, disassemble or reverse engineer the Software, or create modified versions of
+      it, except where the law expressly allows this despite this restriction;
+   c) remove or change any copyright notice, licence text or author credit;
+   d) claim the Software, or work based on it, as your own.
+
+3. Addons and the API
+   You may compile your own plugins against the API and release them under any terms you
+   choose, as long as they do not include (shade) the API or any part of the Software. The API
+   is provided at runtime by UniverseCore. CrewCo claims no rights in your addons.
+
+4. Artwork
+   The UniverseSuite names, icons and banners may be used to link to or talk about the Software
+   (for example on a server listing that says it runs UniverseSuite). They may not be used to
+   brand other products.
+
+5. No warranty
+   THE SOFTWARE AND THE API ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL CREWCO BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, INCLUDING LOSS OF DATA, ARISING FROM OR IN CONNECTION WITH THE
+   SOFTWARE OR ITS USE. BACK UP YOUR SERVER.
+
+6. Termination
+   This licence ends automatically if you break it. When it ends you must stop using and delete
+   your copies of the Software.
+
+Questions or permission requests: https://github.com/Crew-co/UniverseSuiteDocs/issues

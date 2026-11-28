@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#455A64"/><stop offset="1" stop-color="#FF9800"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.28"/></filter>
+    <mask id="gm"><rect width="512" height="512" fill="white"/><circle cx="256" cy="256" r="58" fill="black"/></mask>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#shine)"/>
+  <rect x="22" y="22" width="468" height="468" rx="106" fill="none" stroke="#fff" stroke-opacity="0.18" stroke-width="4"/>
+  <g filter="url(#shadow)"><g mask="url(#gm)"><polygon points="229.9,88.0 282.1,88.0 286.3,131.6 322.5,146.7 356.4,118.8 393.2,155.6 365.3,189.5 380.4,225.7 424.0,229.9 424.0,282.1 380.4,286.3 365.3,322.5 393.2,356.4 356.4,393.2 322.5,365.3 286.3,380.4 282.1,424.0 229.9,424.0 225.7,380.4 189.5,365.3 155.6,393.2 118.8,356.4 146.7,322.5 131.6,286.3 88.0,282.1 88.0,229.9 131.6,225.7 146.7,189.5 118.8,155.6 155.6,118.8 189.5,146.7 225.7,131.6" fill="#FFFFFF"/><circle cx="256" cy="256" r="136" fill="#FFFFFF"/></g></g>
+</svg>

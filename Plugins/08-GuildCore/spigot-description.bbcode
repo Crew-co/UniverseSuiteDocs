@@ -1,0 +1,68 @@
+[CENTER][IMG]https://raw.githubusercontent.com/Crew-co/UniverseSuiteDocs/main/docs/branding/banners/guildcore.png[/IMG][/CENTER]
+
+Guilds that work across borders: a contracts and bounties board with escrowed rewards, recruitment with applications, specialisations, a rank permission matrix, levels and perks, a logged shared vault, weekly missions and alliances. Pairs with Kingdoms — kingdoms hold land, guilds get hired. Paper & Folia.
+
+[QUOTE][B]Part of [URL='https://crew-co.github.io/UniverseSuiteDocs']UniverseSuite[/URL].[/B] Needs [URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']UniverseCore[/URL] (free). Install only the plugins you want — they connect automatically.[/QUOTE]
+
+[SIZE=5][B]Features[/B][/SIZE]
+
+[LIST]
+[*][B]Contracts board[/B] — Players, guilds and kingdoms post paid jobs — hunt mobs, gather blocks, deliver items — and guilds take them on. The reward sits in escrow: paid on completion, refunded on cancel or expiry, pro-rata for half-finished deliveries.
+[*][B]Bounties[/B] — [FONT=Courier New]/bounty <player> <reward>[/FONT] puts a price on someone's head. Guildmates, kingdom-mates and the poster can't cash it in. Big bounties are announced.
+[*][B]Recruitment[/B] — Open, applications or invite-only. [FONT=Courier New]/guild list[/FONT] browses guilds; officers get clickable accept/deny prompts.
+[*][B]Specialisations[/B] — Artisans, Mercenaries, Adventurers or Warband (or your own in config) — each boosts a different way of earning guild XP.
+[*][B]Rank permissions[/B] — [FONT=Courier New]/guild perms[/FONT] decides who may invite, kick, open the vault, withdraw, take contracts, set the home and make allies.
+[*][B]Levels, vault & bank[/B] — Guild XP unlocks member XP boosts, more slots and a bigger vault. Every vault visit is logged ([FONT=Courier New]/guild vaultlog[/FONT]); the bank has a full ledger.
+[*][B]Weekly missions[/B] — Shared goals that reset weekly: kill, mine, craft, fish, quests, world bosses, rifts and kingdom war kills.
+[*][B]Alliances, chat & MOTD[/B] — Allies, guild and ally chat, rankings, and a message of the day shown on login.
+[*][B]Kingdoms integration[/B] — Swear allegiance to a kingdom: fight in its wars, get granted land plots, pay daily tribute.
+[/LIST]
+
+[SIZE=5][B]Requirements[/B][/SIZE]
+
+[LIST]
+[*]Paper 1.16.5 through 26.x (Paper), 1.19.4+ (Folia)
+[*]Java 8+ (whatever your server version needs)
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/UniverseCore/']UniverseCore[/URL]
+[*]Optional: [URL='https://crew-co.github.io/UniverseSuiteDocs/MarketForge/']MarketForge[/URL], [URL='https://crew-co.github.io/UniverseSuiteDocs/QuestWeaver/']QuestWeaver[/URL], [URL='https://crew-co.github.io/UniverseSuiteDocs/Ascension/']Ascension[/URL]
+[/LIST]
+
+[SIZE=5][B]Quick start[/B][/SIZE]
+
+[LIST=1]
+[*]Install UniverseCore and GuildCore (MarketForge for the bank, contracts and bounties), start once.
+[*]Players run [FONT=Courier New]/guild create <tag> <name>[/FONT], then [FONT=Courier New]/guild recruit open[/FONT] and [FONT=Courier New]/guild focus[/FONT].
+[*]Open the board with [FONT=Courier New]/contract[/FONT].
+[/LIST]
+
+[SIZE=5][B]Commands[/B][/SIZE]
+
+[SPOILER=Commands]
+[LIST]
+[*][FONT=Courier New]/contract[/FONT] (/contracts, /jobs) — The contracts board: hire guilds, post bounties
+[*][FONT=Courier New]/bounty[/FONT] (/bounties) — Put a price on someone's head
+[*][FONT=Courier New]/guild[/FONT] (/g) — Guilds
+[/LIST]
+[/SPOILER]
+
+Every subcommand, permission and config option is in the [B][URL='https://crew-co.github.io/UniverseSuiteDocs/GuildCore/']full guide[/URL][/B].
+
+[SIZE=5][B]Placeholders[/B][/SIZE]
+
+[FONT=Courier New]{bounty}[/FONT], [FONT=Courier New]{guild}[/FONT], [FONT=Courier New]{guild_level}[/FONT], [FONT=Courier New]{guild_rank}[/FONT], [FONT=Courier New]{guild_tag}[/FONT]
+
+[SIZE=5][B]FAQ[/B][/SIZE]
+
+[B]Can money get lost on a contract?[/B]  
+No. The reward leaves the poster when the job is posted and is held in a system escrow account until it's paid out or refunded.
+
+[B]Do boss, rift and war missions need other plugins?[/B]  
+Yes — MythicEncounters, Rift and Kingdoms. They ship commented out in config.yml so guilds never roll a mission they can't do.
+
+[SIZE=5][B]Links[/B][/SIZE]
+
+[LIST]
+[*][URL='https://crew-co.github.io/UniverseSuiteDocs/GuildCore/']Guide[/URL] · [URL='https://crew-co.github.io/UniverseSuiteDocs']All UniverseSuite plugins[/URL] · [URL='https://github.com/Crew-co/UniverseSuiteDocs/issues']Report a bug[/URL]
+[/LIST]
+
+Free to use on any server. All rights reserved — see the [URL='https://github.com/Crew-co/UniverseSuiteDocs/blob/main/LICENSE']licence[/URL].

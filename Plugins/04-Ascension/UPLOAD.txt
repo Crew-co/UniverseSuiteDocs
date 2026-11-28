@@ -1,0 +1,41 @@
+Ascension — upload sheet (#04 in the upload order)
+========================================================================
+Jar to upload:   Ascension-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      Nexus
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            Ascension
+Slug:            ascension  (or universesuite-ascension if taken)
+Summary:
+    Config-driven skills with XP curves, classes, level perks, abilities, skill trees with a
+    GUI, prestige, level rewards and rank XP boosts — with real anti-farm protection. Paper &
+    Folia.
+Icon:            icon-512.png
+Categories:      game-mechanics, equipment
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/Ascension/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); Nexus (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           Ascension
+Tag line:        Skills, classes, perks, abilities, skill trees and prestige
+Category:        Mechanics
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/Ascension/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

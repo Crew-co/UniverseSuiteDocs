@@ -1,0 +1,41 @@
+QuestWeaver — upload sheet (#07 in the upload order)
+========================================================================
+Jar to upload:   QuestWeaver-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      Nexus, LivingWorld, MarketForge, Ascension, Relics
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            QuestWeaver
+Slug:            questweaver  (or universesuite-questweaver if taken)
+Summary:
+    Branching multi-stage quests written in YAML or built in-game, daily/weekly repeats, NPC
+    offers and turn-ins, a quest log GUI with tracking, and objective types other plugins can
+    add. Paper & Folia.
+Icon:            icon-512.png
+Categories:      adventure, game-mechanics
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/QuestWeaver/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); Nexus (optional); LivingWorld (optional); MarketForge (optional); Ascension (optional); Relics (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           QuestWeaver
+Tag line:        Branching quests with an in-game editor, NPC hand-ins and repeats
+Category:        Mechanics
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/QuestWeaver/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0

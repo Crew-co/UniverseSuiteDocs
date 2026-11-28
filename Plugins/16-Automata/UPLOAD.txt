@@ -1,0 +1,41 @@
+Automata — upload sheet (#16 in the upload order)
+========================================================================
+Jar to upload:   Automata-1.0.0.jar   (from build/libs or the GitHub release)
+Needs first:     UniverseCore
+Works with:      MarketForge, Ascension, Multiverse
+
+MODRINTH  (Create a project -> Plugin)
+------------------------------------------------------------------------
+Name:            Automata
+Slug:            automata  (or universesuite-automata if taken)
+Summary:
+    Rules that react to joins, kills, quests, boss kills, seasons, wars, market activity and
+    more, with conditions, once-per-day claims with streaks, variables, delays and custom
+    commands. Paper & Folia.
+Icon:            icon-512.png
+Categories:      utility, management
+License:         All Rights Reserved  (Modrinth: choose 'All Rights Reserved'; SPDX LicenseRef-All-Rights-Reserved)
+Environment:     client side: unsupported   server side: required
+Description:     paste modrinth-description.md
+Gallery:         banner.png  (tick 'Featured')
+Source:          leave empty (closed source)
+Issues:          https://github.com/Crew-co/UniverseSuiteDocs/issues
+Wiki:            https://crew-co.github.io/UniverseSuiteDocs/Automata/
+Version upload:
+    Version number: 1.0.0     Channel: Release
+    Loaders:        Paper, Folia
+    Game versions:  every release from 1.16.5 up (see START-HERE.md for the list); Folia only exists for 1.19.4+
+    Dependencies:   UniverseCore (required); MarketForge (optional); Ascension (optional); Multiverse (optional)   <- add once those projects exist on Modrinth
+
+SPIGOTMC  (Resources -> Post Resource)
+------------------------------------------------------------------------
+Title:           Automata
+Tag line:        Trigger → condition → action rules that replace tiny plugins
+Category:        Tools and Utilities
+Icon:            icon-128.png
+Native version:  1.16
+Tested versions: tick 1.16 - 1.21 (and newer when listed)
+Source code:     leave empty (closed source)
+Wiki/docs:       https://crew-co.github.io/UniverseSuiteDocs/Automata/
+Description:     switch the editor to BBCode ([ ] button), paste spigot-description.bbcode
+Version string:  1.0.0
