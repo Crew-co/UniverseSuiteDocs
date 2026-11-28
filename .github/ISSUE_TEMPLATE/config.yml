@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Guides
+    url: https://crew-co.github.io/UniverseSuiteDocs/
+    about: Setup guides, commands, permissions and troubleshooting for every plugin.

@@ -1,0 +1,21 @@
+/* UniverseSuite colours (#5B2EFF -> #00C2FF) */
+:root, [data-md-color-scheme="default"] {
+  --md-primary-fg-color: #5B2EFF;
+  --md-primary-fg-color--light: #7D5BFF;
+  --md-primary-fg-color--dark: #4220CC;
+  --md-accent-fg-color: #00A6DB;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #4A25D6;
+  --md-primary-fg-color--light: #6A47F0;
+  --md-primary-fg-color--dark: #351BA3;
+  --md-accent-fg-color: #00C2FF;
+  --md-typeset-a-color: #8FB8FF;
+}
+.md-header, .md-tabs {
+  background: linear-gradient(90deg, #5B2EFF 0%, #2F6BFF 60%, #00A6DB 100%);
+}
+/* banners and plugin icons */
+.md-typeset img[alt] { border-radius: 8px; }
+.md-typeset table img { width: 48px; height: 48px; border-radius: 10px; vertical-align: middle; }
+.md-typeset table:not([class]) td:first-child:has(img) { width: 64px; }
