@@ -3,14 +3,19 @@
 UniverseSuite itself is closed source, but the **UniverseSuite API** is published so you can write addons that hook into it. Addons are yours: you can release them under any licence you like.
 
 ## Getting the API
-Each [release](https://github.com/Crew-co/UniverseSuiteDocs/releases) has a `universe-api-<version>.jar` attached. Put it in your project (e.g. `libs/`) and compile against it — never shade it, UniverseCore provides it at runtime.
+The API is public at **[Crew-co/UniverseSuiteAPI](https://github.com/Crew-co/UniverseSuiteAPI)** (MIT licence) and builds through JitPack — no account or token needed:
 
 ```kotlin
 // build.gradle.kts
+repositories {
+    maven("https://jitpack.io")
+}
 dependencies {
-    compileOnly(files("libs/universe-api-1.0.0.jar"))
+    compileOnly("com.github.Crew-co:UniverseSuiteAPI:v1.0.0")
 }
 ```
+
+Always `compileOnly` (Maven: `provided`) — never shade it, UniverseCore provides it at runtime. Use the tag that matches the UniverseSuite version on your server, or `main-SNAPSHOT` for the newest. Prefer a plain jar? Every [release](https://github.com/Crew-co/UniverseSuiteDocs/releases) has `universe-api-1.0.0.jar` attached.
 
 Questions, API requests and bug reports: https://github.com/Crew-co/UniverseSuiteDocs/issues
 
