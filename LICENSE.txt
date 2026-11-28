@@ -3,7 +3,8 @@ Copyright (c) 2025-2026 CrewCo. All rights reserved.
 
 "The Software" means the UniverseSuite plugins (UniverseCore, every UniverseSuite module and
 NexusVelocity), their source code, compiled jars, configuration files, artwork and documentation.
-"The API" means the universe-api jar that CrewCo publishes for addon developers.
+"The API" means universe-api, which CrewCo publishes for addon developers at
+https://github.com/Crew-co/UniverseSuiteAPI under the MIT licence.
 
 1. Permission to use
    You may download the Software free of charge from CrewCo's official pages (Modrinth, SpigotMC
@@ -21,9 +22,9 @@ NexusVelocity), their source code, compiled jars, configuration files, artwork a
    d) claim the Software, or work based on it, as your own.
 
 3. Addons and the API
-   You may compile your own plugins against the API and release them under any terms you
-   choose, as long as they do not include (shade) the API or any part of the Software. The API
-   is provided at runtime by UniverseCore. CrewCo claims no rights in your addons.
+   The API is licensed separately under the MIT licence (see its repository), not under this
+   licence. You may release your own plugins built against it under any terms you choose, as
+   long as they do not include any part of the Software. CrewCo claims no rights in your addons.
 
 4. Artwork
    The UniverseSuite names, icons and banners may be used to link to or talk about the Software
@@ -31,7 +32,7 @@ NexusVelocity), their source code, compiled jars, configuration files, artwork a
    brand other products.
 
 5. No warranty
-   THE SOFTWARE AND THE API ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
    PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL CREWCO BE LIABLE FOR ANY CLAIM,
    DAMAGES OR OTHER LIABILITY, INCLUDING LOSS OF DATA, ARISING FROM OR IN CONNECTION WITH THE
